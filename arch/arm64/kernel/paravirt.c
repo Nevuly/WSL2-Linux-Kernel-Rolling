@@ -23,7 +23,10 @@
 
 #include <asm/paravirt.h>
 #include <asm/pvclock-abi.h>
+#include <asm/qspinlock.h>
 #include <asm/smp_plat.h>
+
+DEFINE_STATIC_KEY_FALSE(virt_spin_lock_key);
 
 struct pv_time_stolen_time_region {
 	struct pvclock_vcpu_stolen_time __rcu *kaddr;
