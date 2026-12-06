@@ -1,6 +1,6 @@
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/x86 7.3.7.1 Kernel Configuration
+# Linux/x86 7.3.8.1 Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="gcc (GCC) 16.2.1 20260810"
 CONFIG_CC_IS_GCC=y
@@ -6425,7 +6425,6 @@ CONFIG_RESET_CONTROLLER=y
 #
 CONFIG_GENERIC_PHY=y
 # CONFIG_PHY_CAN_TRANSCEIVER is not set
-# CONFIG_PHY_GOOGLE_USB is not set
 # CONFIG_USB_LGM_PHY is not set
 # CONFIG_PHY_NXP_TJA1145 is not set
 
